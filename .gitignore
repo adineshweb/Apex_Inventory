@@ -1,0 +1,16 @@
+# Dependency directories
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (SENSITIVE - DO NOT COMMIT)
+.env
+server/.env
+
+# Production builds
+client/dist/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log

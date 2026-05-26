@@ -1,0 +1,16 @@
+{
+  "name": "inventory-management",
+  "version": "1.0.0",
+  "description": "MERN-style Inventory Management System with React, Node, Express, and MySQL (Sequelize)",
+  "scripts": {
+    "install:server": "npm install --prefix server",
+    "install:client": "npm install --prefix client",
+    "install:all": "npm install && npm run install:server && npm run install:client",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "dev": "concurrently --kill-others-on-fail \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
